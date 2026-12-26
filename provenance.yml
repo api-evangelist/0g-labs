@@ -119,6 +119,9 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/0g-labs-integration-edges.yml:
     method: unknown
     evidence: no authorship recorded
@@ -131,7 +134,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -203,6 +206,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/0g-labs-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -247,9 +256,27 @@ artifacts:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
       to the provider's source is unverified
+  overlays/0g-labs-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/0g-labs-api-key-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/0g-labs-inference-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/0g-labs-models-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/0g-labs-provider-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/0g-labs-router-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/0g-labs-service-types-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/0g-labs-packages.yml:
     method: searched
     evidence: declared in the artifact
